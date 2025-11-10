@@ -2,7 +2,7 @@ CREATE TABLE [hro].[Entite]
 (
     [IdEntite] [int] IDENTITY(1,1) NOT NULL,
     [IdSalarieResponsable] [int] NULL,
-    [CodeEntite] [nvarchar](50) NOT NULL,
+    [Code] [nvarchar](50) NOT NULL,
     [Grs] [nvarchar](max) NULL,
     [Libelle] [nvarchar](250) NULL,
     [TypeEntite] [nvarchar](100) NULL,        

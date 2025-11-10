@@ -5,6 +5,10 @@ CREATE TABLE [rdr].[Campagne]
     [Annee] [int] NOT NULL,
     [DateDebut] [date] NOT NULL,
     [DateFin] [date] NULL,
+    [DateCreation] [datetime] NOT NULL,
+    [CreePar] [nvarchar](100) NOT NULL,
+    [DateModification] [datetime] NOT NULL,
+    [ModifiePar] [nvarchar](100) NOT NULL,
 
     PRIMARY KEY ([IdCampagne]) 
 )

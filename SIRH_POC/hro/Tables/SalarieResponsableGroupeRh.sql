@@ -4,6 +4,8 @@ CREATE TABLE [hro].[SalarieResponsableGroupeRh]
     [IdSalarieResponsable] [int] NOT NULL,
     [IdGroupeValideur] [int] NOT NULL,
     [DateAffectation] [datetime] NOT NULL,
+    [DateCreation] [datetime] NOT NULL,
+    [DateModification] [datetime] NULL,
 
     PRIMARY KEY ([IdSalarieResponsableGroupeRh]),
     FOREIGN KEY([IdGroupeValideur]) REFERENCES [hro].[GroupeValideurRh] ([IdGroupeValideurRh]),

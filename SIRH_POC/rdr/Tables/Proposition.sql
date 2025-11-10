@@ -32,6 +32,10 @@ CREATE TABLE [rdr].[Proposition]
     [TypeUserEditeur] [int] NOT NULL,
     [DateOperation] [datetime] NOT NULL,
     [NomEditeur] [nvarchar](250) NULL,
+    [DateCreation] [datetime] NOT NULL,
+    [CreePar] [nvarchar](100) NOT NULL,
+    [DateModification] [datetime] NOT NULL,
+    [ModifiePar] [nvarchar](100) NOT NULL,
 
     PRIMARY KEY ([IdProposition]),
     FOREIGN KEY([IdCampagne]) REFERENCES [rdr].[Campagne] ([IdCampagne]),

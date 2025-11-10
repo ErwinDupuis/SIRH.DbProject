@@ -1,12 +1,12 @@
 CREATE TABLE [hro].[Affectation]
 (
     [IdAffectation] [int] IDENTITY(1,1) NOT NULL,
-    [IdStructure] [int] NOT NULL,
-    [IdEntite] [int] NULL,
     [IdSalarie] [int] NOT NULL,
-    [DateCreation] [datetime] NOT NULL,
+    [IdStructure] [int] NOT NULL,
+    [IdEntite] [int] NULL,        
     [DateEffet] [datetime] NULL,
     [DateFinEffet] [datetime] NULL,
+    [DateCreation] [datetime] NOT NULL,
     [DateModification] [datetime] NOT NULL,
 
     PRIMARY KEY ([IdAffectation]),

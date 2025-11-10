@@ -63,6 +63,8 @@
     <Folder Include="rdr" />
     <Folder Include="rdr\Tables" />
     <Folder Include="Snapshots" />
+    <Folder Include="import" />
+    <Folder Include="import\Tables" />
   </ItemGroup>
   <ItemGroup>
     <Build Include="hro\Tables\Affectation.sql" />
@@ -74,10 +76,9 @@
     <Build Include="hro\Tables\StructureEntite.sql" />
     <Build Include="hro\Tables\Vehicule.sql" />
     <Build Include="rdr\Tables\Campagne.sql" />
-    <Build Include="rdr\Tables\CampagneCoefficient.sql" />
+    <Build Include="rdr\Tables\CampagneCoefficientPfa.sql" />
     <Build Include="rdr\Tables\CampagneTypeCampagne.sql" />
     <Build Include="rdr\Tables\EntiteCampagne.sql" />
-    <Build Include="rdr\Tables\ImportFichier.sql" />
     <Build Include="rdr\Tables\Prime.sql" />
     <Build Include="rdr\Tables\Proposition.sql" />
     <Build Include="rdr\Tables\Rubrique.sql" />
@@ -92,6 +93,15 @@
     <Build Include="hro\hro_schema.sql" />
     <Build Include="rdr\rdr_schema.sql" />
     <Build Include="ref\ref_schema.sql" />
+    <Build Include="import\Tables\Import.sql" />
+    <Build Include="import\Tables\ImportAffectation.sql" />
+    <Build Include="import\Tables\ImportAffectationGroupeRh.sql" />
+    <Build Include="import\Tables\ImportArbre.sql" />
+    <Build Include="import\Tables\ImportEntite.sql" />
+    <Build Include="import\Tables\ImportGroupeValideurRh.sql" />
+    <Build Include="import\Tables\ImportSalarie.sql" />
+    <Build Include="import\Tables\ImportVehicule.sql" />
+    <Build Include="import\Tables\ImportPrime.sql" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Snapshots\SIRH_POC_20251101_17-04-34.dacpac" />

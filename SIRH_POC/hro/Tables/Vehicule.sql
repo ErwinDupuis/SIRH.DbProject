@@ -13,6 +13,7 @@ CREATE TABLE [hro].[Vehicule]
     [Redevance] [decimal](18, 2) NULL,
     [Societe] [nvarchar](250) NULL,
     [Transmission] [nvarchar](250) NULL,
+    [DateCreation] [datetime] NOT NULL,
     [DateModification] [datetime] NOT NULL,
 
     PRIMARY KEY ([IdVehicule]),
