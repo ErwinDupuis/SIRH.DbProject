@@ -1,0 +1,100 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <Name>SIRH_POC</Name>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectVersion>4.1</ProjectVersion>
+    <ProjectGuid>{bff72da0-d53e-4bf1-9994-62a43c36ece4}</ProjectGuid>
+    <DSP>Microsoft.Data.Tools.Schema.Sql.Sql160DatabaseSchemaProvider</DSP>
+    <OutputType>Database</OutputType>
+    <RootPath>
+    </RootPath>
+    <RootNamespace>SIRH_POC</RootNamespace>
+    <AssemblyName>SIRH_POC</AssemblyName>
+    <ModelCollation>1033, CI</ModelCollation>
+    <DefaultFileStructure>BySchemaAndSchemaType</DefaultFileStructure>
+    <DeployToDatabase>True</DeployToDatabase>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <TargetLanguage>CS</TargetLanguage>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <SqlServerVerification>False</SqlServerVerification>
+    <IncludeCompositeObjects>True</IncludeCompositeObjects>
+    <TargetDatabaseSet>True</TargetDatabaseSet>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <BuildScriptName>$(MSBuildProjectName).sql</BuildScriptName>
+    <TreatWarningsAsErrors>False</TreatWarningsAsErrors>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <BuildScriptName>$(MSBuildProjectName).sql</BuildScriptName>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">11.0</VisualStudioVersion>
+    <!-- Default to the v11.0 targets path if the targets file for the current VS version is not found -->
+    <SSDTExists Condition="Exists('$(MSBuildExtensionsPath)\Microsoft\VisualStudio\v$(VisualStudioVersion)\SSDT\Microsoft.Data.Tools.Schema.SqlTasks.targets')">True</SSDTExists>
+    <VisualStudioVersion Condition="'$(SSDTExists)' == ''">11.0</VisualStudioVersion>
+  </PropertyGroup>
+  <Import Condition="'$(SQLDBExtensionsRefPath)' != ''" Project="$(SQLDBExtensionsRefPath)\Microsoft.Data.Tools.Schema.SqlTasks.targets" />
+  <Import Condition="'$(SQLDBExtensionsRefPath)' == ''" Project="$(MSBuildExtensionsPath)\Microsoft\VisualStudio\v$(VisualStudioVersion)\SSDT\Microsoft.Data.Tools.Schema.SqlTasks.targets" />
+  <ItemGroup>
+    <Folder Include="Properties" />
+    <Folder Include="ref" />
+    <Folder Include="ref\Tables" />
+    <Folder Include="hro" />
+    <Folder Include="hro\Tables" />
+    <Folder Include="rdr" />
+    <Folder Include="rdr\Tables" />
+    <Folder Include="Snapshots" />
+  </ItemGroup>
+  <ItemGroup>
+    <Build Include="hro\Tables\Affectation.sql" />
+    <Build Include="hro\Tables\Entite.sql" />
+    <Build Include="hro\Tables\GroupeValideurRh.sql" />
+    <Build Include="hro\Tables\Salarie.sql" />
+    <Build Include="hro\Tables\SalarieResponsableGroupeRh.sql" />
+    <Build Include="hro\Tables\Structure.sql" />
+    <Build Include="hro\Tables\StructureEntite.sql" />
+    <Build Include="hro\Tables\Vehicule.sql" />
+    <Build Include="rdr\Tables\Campagne.sql" />
+    <Build Include="rdr\Tables\CampagneCoefficient.sql" />
+    <Build Include="rdr\Tables\CampagneTypeCampagne.sql" />
+    <Build Include="rdr\Tables\EntiteCampagne.sql" />
+    <Build Include="rdr\Tables\ImportFichier.sql" />
+    <Build Include="rdr\Tables\Prime.sql" />
+    <Build Include="rdr\Tables\Proposition.sql" />
+    <Build Include="rdr\Tables\Rubrique.sql" />
+    <Build Include="rdr\Tables\TypeCampagne.sql" />
+    <Build Include="ref\Tables\Categorie.sql" />
+    <Build Include="ref\Tables\Coefficient.sql" />
+    <Build Include="ref\Tables\Echelon.sql" />
+    <Build Include="ref\Tables\Emploi.sql" />
+    <Build Include="ref\Tables\NatureContrat.sql" />
+    <Build Include="ref\Tables\Niveau.sql" />
+    <Build Include="ref\Tables\RegroupementMetier.sql" />
+    <Build Include="hro\hro_schema.sql" />
+    <Build Include="rdr\rdr_schema.sql" />
+    <Build Include="ref\ref_schema.sql" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Snapshots\SIRH_POC_20251101_17-04-34.dacpac" />
+    <None Include="SIRH_POC.publish.xml" />
+  </ItemGroup>
+</Project>

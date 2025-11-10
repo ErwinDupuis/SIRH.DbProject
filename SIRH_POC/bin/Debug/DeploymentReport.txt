@@ -1,0 +1,76 @@
+﻿** Met en surbrillance
+     Tables qui seront recréées avec les données migrées
+       Aucun
+     Index ordonnés en clusters à supprimer
+       Aucun
+     Index ordonnés en clusters à créer.
+       Aucun
+     Problèmes de données possibles
+       Aucun
+
+** Actions de l'utilisateur
+     Créer
+       [hro] (Schéma)
+       [rdr] (Schéma)
+       [ref] (Schéma)
+       [hro].[Vehicule] (Table)
+       [hro].[StructureEntite] (Table)
+       [hro].[Structure] (Table)
+       [hro].[SalarieResponsableGroupeRh] (Table)
+       [hro].[Salarie] (Table)
+       [hro].[GroupeValideurRh] (Table)
+       [hro].[Entite] (Table)
+       [hro].[Affectation] (Table)
+       [rdr].[TypeCampagne] (Table)
+       [rdr].[Rubrique] (Table)
+       [rdr].[Proposition] (Table)
+       [rdr].[Prime] (Table)
+       [rdr].[ImportFichier] (Table)
+       [rdr].[EntiteCampagne] (Table)
+       [rdr].[CampagneTypeCampagne] (Table)
+       [rdr].[CampagneCoefficientPfa] (Table)
+       [rdr].[Campagne] (Table)
+       [ref].[NatureContrat] (Table)
+       [ref].[Emploi] (Table)
+       [ref].[Echelon] (Table)
+       [ref].[Coefficient] (Table)
+       [ref].[Categorie] (Table)
+       [ref].[RegroupementMetier] (Table)
+       [ref].[Niveau] (Table)
+       Clé étrangère: contrainte sans nom sur [hro].[Vehicule] (Clé étrangère)
+       Clé étrangère: contrainte sans nom sur [hro].[StructureEntite] (Clé étrangère)
+       Clé étrangère: contrainte sans nom sur [hro].[StructureEntite] (Clé étrangère)
+       Clé étrangère: contrainte sans nom sur [hro].[StructureEntite] (Clé étrangère)
+       Clé étrangère: contrainte sans nom sur [hro].[StructureEntite] (Clé étrangère)
+       Clé étrangère: contrainte sans nom sur [hro].[StructureEntite] (Clé étrangère)
+       Clé étrangère: contrainte sans nom sur [hro].[SalarieResponsableGroupeRh] (Clé étrangère)
+       Clé étrangère: contrainte sans nom sur [hro].[SalarieResponsableGroupeRh] (Clé étrangère)
+       Clé étrangère: contrainte sans nom sur [hro].[Salarie] (Clé étrangère)
+       Clé étrangère: contrainte sans nom sur [hro].[Salarie] (Clé étrangère)
+       Clé étrangère: contrainte sans nom sur [hro].[Salarie] (Clé étrangère)
+       Clé étrangère: contrainte sans nom sur [hro].[Entite] (Clé étrangère)
+       Clé étrangère: contrainte sans nom sur [hro].[Affectation] (Clé étrangère)
+       Clé étrangère: contrainte sans nom sur [hro].[Affectation] (Clé étrangère)
+       Clé étrangère: contrainte sans nom sur [hro].[Affectation] (Clé étrangère)
+       Clé étrangère: contrainte sans nom sur [rdr].[Proposition] (Clé étrangère)
+       Clé étrangère: contrainte sans nom sur [rdr].[Proposition] (Clé étrangère)
+       Clé étrangère: contrainte sans nom sur [rdr].[Proposition] (Clé étrangère)
+       Clé étrangère: contrainte sans nom sur [rdr].[Proposition] (Clé étrangère)
+       Clé étrangère: contrainte sans nom sur [rdr].[Proposition] (Clé étrangère)
+       Clé étrangère: contrainte sans nom sur [rdr].[Proposition] (Clé étrangère)
+       Clé étrangère: contrainte sans nom sur [rdr].[Proposition] (Clé étrangère)
+       Clé étrangère: contrainte sans nom sur [rdr].[Proposition] (Clé étrangère)
+       Clé étrangère: contrainte sans nom sur [rdr].[Prime] (Clé étrangère)
+       Clé étrangère: contrainte sans nom sur [rdr].[Prime] (Clé étrangère)
+       Clé étrangère: contrainte sans nom sur [rdr].[Prime] (Clé étrangère)
+       Clé étrangère: contrainte sans nom sur [rdr].[Prime] (Clé étrangère)
+       Clé étrangère: contrainte sans nom sur [rdr].[Prime] (Clé étrangère)
+       Clé étrangère: contrainte sans nom sur [rdr].[EntiteCampagne] (Clé étrangère)
+       Clé étrangère: contrainte sans nom sur [rdr].[EntiteCampagne] (Clé étrangère)
+       Clé étrangère: contrainte sans nom sur [rdr].[EntiteCampagne] (Clé étrangère)
+       Clé étrangère: contrainte sans nom sur [rdr].[CampagneTypeCampagne] (Clé étrangère)
+       Clé étrangère: contrainte sans nom sur [rdr].[CampagneTypeCampagne] (Clé étrangère)
+       Clé étrangère: contrainte sans nom sur [rdr].[CampagneCoefficientPfa] (Clé étrangère)
+       Clé étrangère: contrainte sans nom sur [rdr].[CampagneCoefficientPfa] (Clé étrangère)
+
+** Actions de support

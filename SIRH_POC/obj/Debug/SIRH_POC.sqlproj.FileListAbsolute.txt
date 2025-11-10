@@ -1,0 +1,6 @@
+C:\Workspace\Database Projects\SIRH_POC\SIRH_POC\bin\Debug\SIRH_POC.dacpac
+C:\Workspace\Database Projects\SIRH_POC\SIRH_POC\bin\Debug\SIRH_POC.dll
+C:\Workspace\Database Projects\SIRH_POC\SIRH_POC\bin\Debug\SIRH_POC.pdb
+C:\Workspace\Database Projects\SIRH_POC\SIRH_POC\obj\Debug\SIRH_POC.sqlproj.AssemblyReference.cache
+C:\Workspace\Database Projects\SIRH_POC\SIRH_POC\obj\Debug\SIRH_POC.dll
+C:\Workspace\Database Projects\SIRH_POC\SIRH_POC\obj\Debug\SIRH_POC.pdb
